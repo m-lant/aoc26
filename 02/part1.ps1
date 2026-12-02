@@ -1,0 +1,1 @@
+$p = 'roygbv'.ToCharArray(); $c = [char]'r'; $t = 0; $l = @{}; for ($i = 0; $i -lt 6; $i++) { $l[$p[$i]] = $i} foreach ($h in (Get-Content -Path 'in.txt' -Raw).ToCharArray()) { $t += ($l[$h] - $l[$c] + 5) % 6 + 1; $c = $h; } $t
